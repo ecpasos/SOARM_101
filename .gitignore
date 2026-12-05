@@ -8,8 +8,10 @@ __pycache__/
 .ruff_cache/
 *.egg-info/
 
-# Local outputs and agent skills
+# Local outputs, generated chess textures, MuJoCo logs, and agent skills
 outputs/
+.chess_generated_assets/
+MUJOCO_LOG.TXT
 skills/
 
 # OS / Editor
