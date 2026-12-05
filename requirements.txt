@@ -1,0 +1,4 @@
+gymnasium>=1.0.0
+mujoco>=3.1.0
+numpy>=1.26.0
+so101-nexus>=0.12.1

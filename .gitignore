@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+*.egg-info/
+
+# Local outputs and agent skills
+outputs/
+skills/
+
+# OS / Editor
+.DS_Store
